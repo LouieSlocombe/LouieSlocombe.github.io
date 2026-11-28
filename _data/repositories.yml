@@ -1,4 +1,5 @@
 # Reviewed against public GitHub READMEs and source on 2026-11-15.
+# Checked against GitHub for renamed, deleted, and new public repositories on 2026-11-28.
 # Curated portfolio: include original work and substantial collaborations only.
 # Within each group, project order is a rough editorial ranking: higher research
 # impact and more substantial personal contributions first. Preserve this order.
@@ -81,6 +82,15 @@ groups:
           - Photovoltaics
           - Electronic structure
         docs: https://solphin.readthedocs.io/en/latest/
+      - repo: SMTG-Bham/py-envtok
+        name: py-envtok
+        kind: Collaboration
+        language: Python
+        summary: "Chooses compact subsets of atomistic datasets and audits which local chemical environments they cover, then exports
+          the selected structures and labels for training. The periodic workflow implements the EnvTok method of Moerman et al."
+        tags:
+          - Atomistic datasets
+          - Machine learning
   - id: quantum
     title: Reactions & quantum dynamics
     question: Following reactions with quantum nuclei.
@@ -214,12 +224,12 @@ groups:
         tags:
           - Literature mining
           - Machine learning
-      - repo: SMTG-Bham/figrecover
-        name: figrecover
+      - repo: SMTG-Bham/plottracer
+        name: plottracer
         kind: Collaboration
         language: Python
-        summary: "For the numbers that are available only in a published figure. It traces curves in images or reads vector paths in PDF
-          and SVG plots, then exports CSV data in the original units."
+        summary: "For the numbers that are available only in a published figure. It traces curves in images or reads vector paths in PDF,
+          SVG, and EPS plots, then exports CSV data in the original units. Formerly named figrecover."
         tags:
           - Figure digitisation
           - Data extraction
@@ -422,15 +432,6 @@ groups:
         tags:
           - Molecular dynamics
           - Accelerators
-      - repo: LouieSlocombe/sella_crash
-        name: sella_crash
-        kind: Debugging example
-        language: Python / Data
-        summary: "A small example that reproduces a Sella intrinsic reaction-coordinate problem. The Python script, NWChem input and
-          output, transition-state trajectory, and submission script are all included."
-        tags:
-          - Debugging
-          - Reaction pathways
       - repo: LouieSlocombe/LouieSlocombe
         name: GitHub profile
         kind: Profile

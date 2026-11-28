@@ -41,7 +41,9 @@ device. The accompanying 2026 manuscript is a preprint, being prepared for submi
 
 Many materials do not have a repeating crystal lattice. Through **AmorphGen**, developed with the Scanlon Materials
 Theory Group, I contribute to methods for constructing amorphous structures by random placement, simulated melting
-and cooling, or combinations of these approaches.
+and cooling, or combinations of these approaches. Our 2026 preprint describes the package, which works with classical
+and machine-learning interatomic potentials and includes analysis for comparing generated structures with measurements
+{% cite kaewmeechai2026amorphgen %}.
 
 Generating several plausible structures lets us explore how much a calculated property depends on the particular
 atomic arrangement. This complements my work on [molecular simulation]({{ '/projects/molecular_simulation.html' | relative_url }}).

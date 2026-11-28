@@ -65,6 +65,18 @@ cox2026solphin:
   attribution: Cox et al., Solphin (2026), Figure 1.
   license: CC BY 4.0
   license_url: https://creativecommons.org/licenses/by/4.0/
+kaewmeechai2026amorphgen:
+  path: /assets/img/publication_preview/kaewmeechai2026amorphgen.png
+  width: 780
+  height: 1094
+  alt: Routes from random placement or a crystal to amorphous gallium oxide, with AmorphGen's generation steps, potentials, and analysis tools.
+  source: https://arxiv.org/abs/2611.29539
+  image_source: https://arxiv.org/html/2611.29539v1/fig_overview.png
+  figure: Figure 1
+  attribution: Kaewmeechai et al., AmorphGen (2026), Figure 1.
+  license: CC BY 4.0
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  extraction: Original figure image from the arXiv HTML version, no modifications.
 king2023tautomerisation:
   path: /assets/img/publication_preview/king2023tautomerisation.jpg
   width: 666

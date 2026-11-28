@@ -26,7 +26,7 @@ with different experimental conditions. I build tools to bring those records tog
 needed to interpret them.
 
 My recent work includes **PaperMinerToolkit**, developed with the Scanlon Materials Theory Group, for collecting papers
-and extracting structured information using text and vision models. **figrecover** recovers numerical data from plotted
+and extracting structured information using text and vision models. **plottracer** recovers numerical data from plotted
 curves. These tools help with data collection; checking the extracted values, units, and experimental context remains
 part of the research.
 
@@ -48,5 +48,6 @@ are reliable. My wider [simulation-methods work]({{ '/projects/molecular_simulat
 
 The public tools are [openmmpolymer](https://github.com/LouieSlocombe/openmmpolymer),
 [PaperMinerToolkit](https://github.com/SMTG-Bham/PaperMinerToolkit), and
-[figrecover](https://github.com/SMTG-Bham/figrecover). The
-[code catalogue]({{ '/repositories/' | relative_url }}#materials) gives more detail on their scope.
+[plottracer](https://github.com/SMTG-Bham/plottracer). The code catalogue's
+[materials]({{ '/repositories/' | relative_url }}#materials) and [data]({{ '/repositories/' | relative_url }}#proteins-data)
+sections give more detail on their scope.
