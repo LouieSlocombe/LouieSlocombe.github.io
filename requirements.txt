@@ -1,2 +1,4 @@
 pyyaml
-scholarly
+scholarly==1.7.11
+# scholarly 1.7.11 imports bibtexparser.bibdatabase, which bibtexparser 2.0 removed.
+bibtexparser<2

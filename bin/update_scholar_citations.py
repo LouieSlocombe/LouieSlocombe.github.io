@@ -34,6 +34,9 @@ def load_scholar_user_id() -> str:
 
 SCHOLAR_USER_ID: str = load_scholar_user_id()
 OUTPUT_FILE: str = "_data/citations.yml"
+# Exit status when Google Scholar cannot be reached (EX_TEMPFAIL). The workflow
+# treats it as a skipped update rather than a failure.
+SCHOLAR_UNAVAILABLE_EXIT_CODE: int = 75
 
 
 def get_scholar_citations() -> None:
@@ -42,6 +45,7 @@ def get_scholar_citations() -> None:
     today = datetime.now().strftime("%Y-%m-%d")
 
     # Check if the output file was already updated today
+    existing_data = None
     if os.path.exists(OUTPUT_FILE):
         try:
             with open(OUTPUT_FILE, "r") as f:
@@ -71,7 +75,7 @@ def get_scholar_citations() -> None:
         print(
             f"Error fetching author data from Google Scholar for user ID '{SCHOLAR_USER_ID}': {e}. Please check your internet connection and Scholar user ID."
         )
-        sys.exit(1)
+        sys.exit(SCHOLAR_UNAVAILABLE_EXIT_CODE)
 
     if not author_data:
         print(

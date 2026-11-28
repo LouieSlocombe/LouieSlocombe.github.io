@@ -43,20 +43,25 @@ jobs:
         id: run_citation_update
         shell: bash
         run: |
-          set +e
           echo "🚀 Running citation update script (single attempt)..."
           start_time=$(date)
+          set +e
           timeout 90 python bin/update_scholar_citations.py
           status=$?
+          set -e
           end_time=$(date)
           if [ $status -eq 0 ]; then
             echo "✅ Citation update succeeded (started at $start_time, ended at $end_time)."
             echo "✅ Citation update succeeded." >> $GITHUB_STEP_SUMMARY
+          elif [ $status -eq 75 ] || [ $status -eq 124 ]; then
+            # 75: the script could not reach Google Scholar; 124: the run timed out. The next scheduled run tries again.
+            echo "::warning::Google Scholar was unavailable (exit code $status), so citations were not updated."
+            echo "⚠️ Google Scholar was unavailable (exit code $status), so citations were not updated." >> $GITHUB_STEP_SUMMARY
           else
-            echo "❌ Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
+            echo "::error::Citation update script failed with exit code $status (started at $start_time, ended at $end_time)."
             echo "❌ Citation update script failed with exit code $status." >> $GITHUB_STEP_SUMMARY
+            exit $status
           fi
-          set -e
 
       - name: Save new citations.yml hash
         id: after
