@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-08-26'
+  last_updated: '2026-11-30'
 papers:
   JISRQewAAAAJ:0EnyYjriUFMC:
-    citations: 1
+    citations: 3
     title: "Proton transfer in methylated G\u2013C: nuclear quantum effects and water-assisted hopping"
     year: '2025'
   JISRQewAAAAJ:2osOgNQ5qMEC:
-    citations: 178
+    citations: 205
     title: An open quantum systems approach to proton tunnelling in DNA
     year: '2022'
   JISRQewAAAAJ:3fE2CSJIrl8C:
@@ -29,16 +29,20 @@ papers:
     citations: 0
     title: Conformational Dynamics of 8-Oxoguanine Mispairing Reveal a Mechanism of Polymerase {\lambda} Misincorporation
     year: '2025'
+  JISRQewAAAAJ:9ZlFYXVOiuMC:
+    citations: 0
+    title: 'AmorphGen: A Python package for amorphous structure generation with machine-learning and classical interatomic potentials'
+    year: '2026'
   JISRQewAAAAJ:9yKSN-GCB0IC:
-    citations: 96
+    citations: 108
     title: "Quantum and classical effects in DNA point mutations: Watson\u2013Crick tautomerism in AT and GC base pairs"
     year: '2021'
   JISRQewAAAAJ:IjCSPb-OGe4C:
-    citations: 34
+    citations: 39
     title: Proton transfer during DNA strand separation as a source of mutagenic guanine-cytosine tautomers
     year: '2022'
   JISRQewAAAAJ:LkGwnXOMwfcC:
-    citations: 0
+    citations: 1
     title: 'Single-Molecule Water Motion on h-BN and Graphene: A Paradigm Shift in Understanding the Behaviour of Water on 2D Material Interfaces'
     year: '2025'
   JISRQewAAAAJ:M3ejUd6NZC8C:
@@ -50,7 +54,7 @@ papers:
     title: 'Beyond Quantum Coherence: Sub-Femtosecond Lifetimes Underscore Classical Origins of Selectivity in Acid-Sensing Ion Channel 1'
     year: '2025'
   JISRQewAAAAJ:Tyk-4Ss8FVUC:
-    citations: 14
+    citations: 17
     title: Tautomerisation mechanisms in the Adenine-Thymine Nucleobase pair during DNA strand separation
     year: '2023'
   JISRQewAAAAJ:UeHWp8X0CEIC:
@@ -58,19 +62,19 @@ papers:
     title: Quantum effects in DNA replication fidelity
     year: '2022'
   JISRQewAAAAJ:UebtZRa9Y70C:
-    citations: 1
+    citations: 2
     title: Computational Insight into the Intercalating Properties of Cryptolepine
     year: '2025'
   JISRQewAAAAJ:W7OEmFMy1HYC:
-    citations: 7
+    citations: 8
     title: How proton transfer impacts hachimoji DNA
     year: '2023'
   JISRQewAAAAJ:WF5omc3nYNoC:
-    citations: 11
+    citations: 12
     title: Multiscale simulations reveal the role of PcrA helicase in protecting against spontaneous point mutations in DNA
     year: '2023'
   JISRQewAAAAJ:Y0pCki6q_DkC:
-    citations: 33
+    citations: 37
     title: Quantum tunnelling effects in the guanine-thymine wobble misincorporation via tautomerism
     year: '2023'
   JISRQewAAAAJ:YOwf2qJgpHMC:
@@ -94,7 +98,7 @@ papers:
     title: Quantifying Atmospheric Complexity for Life Detection on Exoplanets using Assembly Theory and Infrared Spectra
     year: '2026'
   JISRQewAAAAJ:d1gkVwhDpl0C:
-    citations: 252
+    citations: 266
     title: 'Quantum biology: An update and perspective'
     year: '2021'
   JISRQewAAAAJ:eQOLeE2rZwMC:
@@ -102,13 +106,17 @@ papers:
     title: Multiscale simulations reveal the role of PcrA helicase in protecting against proton transfer in DNA
     year: '2023'
   JISRQewAAAAJ:hqOjcs7Dif8C:
-    citations: 2
+    citations: 3
     title: The emergence of chirality from metabolism
     year: '2025'
   JISRQewAAAAJ:kNdYIx-mwKoC:
-    citations: 7
+    citations: 11
     title: Understanding water behaviour on 2D material interfaces through single-molecule motion on h-BN and graphene
     year: '2025'
+  JISRQewAAAAJ:mVmsd5A6BfQC:
+    citations: 0
+    title: 'Solphin: Photovoltaic efficiency analysis for bulk materials using Python'
+    year: '2026'
   JISRQewAAAAJ:qxL8FJ1GzNcC:
     citations: 0
     title: 'Assembly Spaces: Formal Definitions and Fast Methods for Approximating Assembly Indices'
@@ -122,7 +130,7 @@ papers:
     title: 'Alkali metal adsorption on metal surfaces: new insights from new tools'
     year: '2021'
   JISRQewAAAAJ:u5HHmVD_uO8C:
-    citations: 12
+    citations: 13
     title: 'Electrical versus optical: Comparing methods for detecting terahertz radiation using neon lamps'
     year: '2018'
   JISRQewAAAAJ:ufrVoPGSRksC:
