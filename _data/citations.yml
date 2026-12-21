@@ -1,12 +1,12 @@
 metadata:
-  last_updated: '2026-12-18'
+  last_updated: '2026-12-21'
 papers:
   JISRQewAAAAJ:0EnyYjriUFMC:
     citations: 5
     title: "Proton transfer in methylated G\u2013C: nuclear quantum effects and water-assisted hopping"
     year: '2025'
   JISRQewAAAAJ:2osOgNQ5qMEC:
-    citations: 213
+    citations: 214
     title: An open quantum systems approach to proton tunnelling in DNA
     year: '2022'
   JISRQewAAAAJ:3fE2CSJIrl8C:
@@ -38,7 +38,7 @@ papers:
     title: "Quantum and classical effects in DNA point mutations: Watson\u2013Crick tautomerism in AT and GC base pairs"
     year: '2021'
   JISRQewAAAAJ:IjCSPb-OGe4C:
-    citations: 42
+    citations: 43
     title: Proton transfer during DNA strand separation as a source of mutagenic guanine-cytosine tautomers
     year: '2022'
   JISRQewAAAAJ:LkGwnXOMwfcC:
@@ -122,7 +122,7 @@ papers:
     title: 'Solphin: Photovoltaic efficiency analysis for bulk materials using Python'
     year: '2026'
   JISRQewAAAAJ:qxL8FJ1GzNcC:
-    citations: 0
+    citations: 1
     title: 'Assembly Spaces: Formal Definitions and Fast Methods for Approximating Assembly Indices'
     year: '2026'
   JISRQewAAAAJ:roLk4NBRz8UC:
